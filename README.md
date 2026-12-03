@@ -37,6 +37,7 @@ Bu sayfa; Türkiye’deki kamu kurumları, yerel yönetimler, özel kuruluşlar 
 ### 📊 Resmi İstatistik / Ekonomi
 - **Resmi İstatistik Portalı** — https://www.resmiistatistik.gov.tr/ · `Dashboard` `Download`
 - **Türkiye İstatistik Kurumu (TÜİK)** — https://www.tuik.gov.tr/ · `Dashboard` `Download`
+  - ↳ **tuik** (TÜİK verileri için resmî olmayan Python paketi) — https://github.com/ardaggec17-byte/tuik · `API` `Download`
 - **Türkiye Cumhuriyet Merkez Bankası (TCMB) — EVDS** — https://evds2.tcmb.gov.tr/ · `API` `Finance`
 
 ### 🏥 Sağlık
@@ -177,6 +178,7 @@ This page curates open data portals in Turkey and international sources related 
 ### 📊 Official Statistics / Economy
 - **Official Statistics Portal** — https://www.resmiistatistik.gov.tr/ · `Dashboard` `Download`
 - **Turkish Statistical Institute (TURKSTAT / TUIK)** — https://www.tuik.gov.tr/ · `Dashboard` `Download`
+  - ↳ **tuik** (unofficial Python client for TUIK data) — https://github.com/ardaggec17-byte/tuik · `API` `Download`
 - **Central Bank of the Republic of Turkey (CBRT / TCMB) — EVDS** — https://evds2.tcmb.gov.tr/ · `API` `Finance`
 
 ### 🏥 Health
