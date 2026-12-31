@@ -123,6 +123,7 @@ Bu sayfa; Türkiye’deki kamu kurumları, yerel yönetimler, özel kuruluşlar 
 - **İTO İstatistiksel Veri** — https://bilgibankasi.ito.org.tr/en/icoc-statistical-data/general · `Download`
 - **CEİD Veri Portalı** — https://veriportali.ceid.org.tr · `Download`
 - **DataInt Databook — Türkiye** - https://databook.dataint.net/tr/ulkeler/turkiye/ · `Dashboard`
+- **Fanidunya — Türkiye Kültürel Hafıza Açık Veri Seti (CC-BY 4.0)** — https://github.com/fanidunya/turkish-cultural-memory-stats · `Download` `Academia`
 .
 
 ---
@@ -260,6 +261,7 @@ This page curates open data portals in Turkey and international sources related 
 - **TOBB Statistics** — https://tobb.org.tr/FuarlarMudurlugu/Sayfalar/Istatistikler.php · `Download`
 - **Istanbul Chamber of Commerce — Statistical Data** — https://bilgibankasi.ito.org.tr/en/icoc-statistical-data/general · `Download`
 - **Gender Equality Monitoring Association (CEID) Data Portal** — https://veriportali.ceid.org.tr · `Download`
+- **Fanidunya — Turkish Cultural Memory Summary Dataset (CC-BY 4.0)** — https://github.com/fanidunya/turkish-cultural-memory-stats · `Download` `Academia`
 
 ---
 
